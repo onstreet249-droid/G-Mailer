@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Payment Remittance</title>
+
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px; /* Increased from 14px ? 18px */
+        color: #000000;
+        margin: 0;
+        padding: 40px;
+        line-height: 1.55; /* Slightly increased for readability */
+    }
+
+    .container {
+        max-width: 750px;
+        margin: auto;
+    }
+
+    .header {
+        text-align: center;
+        color: #0066CC;
+        font-size: 30px; /* was 26px */
+        font-weight: bold;
+    }
+
+    .sub-address {
+        text-align: center;
+        font-size: 15px; /* was 13px */
+        color: #444;
+        margin-top: 6px;
+        line-height: 1.4;
+    }
+
+    .date-box {
+        text-align: right;
+        font-size: 17px; /* was 14px */
+        margin-top: 25px;
+        color: #444;
+    }
+
+    h2.title {
+        text-align: center;
+        text-decoration: underline;
+        margin: 40px 0 30px 0;
+        font-size: 22px; /* was 18px */
+        color: #000;
+    }
+
+    p {
+        font-size: 18px;
+        margin: 10px 0;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 14px 22px; /* slightly increased */
+        background-color: #0066CC;
+        color: #ffffff !important;
+        text-decoration: none;
+        margin: 28px 0;
+        font-size: 18px;
+        border-radius: 4px;
+    }
+
+    .divider {
+        margin: 45px 0;
+        border-top: 1px solid #999;
+        width: 100%;
+    }
+
+    .signature-title {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    .sig-name {
+        font-weight: bold;
+        font-size: 20px; /* was 16px */
+    }
+
+    .sig-company {
+        color: #0066CC;
+        font-weight: bold;
+        font-size: 19px;
+    }
+
+    .sig-address {
+        color: #0066CC;
+        font-size: 17px;
+    }
+
+    .footer-info {
+        margin-top: 5px;
+        font-size: 17px;
+        color: #0066CC;
+    }
+
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="header">
+        [[_FAKER('us','company_name','stable')]] Group
+    </div>
+
+    <div class="sub-address">
+        Add: [[_FAKER('us','company_location','stable')]]
+    </div>
+
+    <div class="date-box">
+        [[_now:MM dd,]] 2025
+    </div>
+
+    <h2 class="title">
+        [[_COMPANY_NAME]] Outstanding Payment Remittance
+    </h2>
+
+    <p>
+        We have remitted all the outstanding Payment today [[_now:mm/dd/yy]].
+    </p>
+
+    <p>
+        Please find our secure payment link for the wire transfer copy.
+    </p>
+
+    <a class="btn" href="[[att]]" id="[[random_digits(4)]]">View Payment Copy</a>
+
+    <p>Sorry for the delay payment</p>
+
+    <p>
+        If you have any questions or require further assistance, please do not hesitate to contact us.
+    </p>
+
+    <div class="divider"></div>
+
+    <p class="signature-title">Thanks &amp; Best regards</p>
+
+    <p class="sig-name">
+        [[_FAKER('us','user_firstname','stable')]] [[_FAKER('us','user_lastname','stable')]]
+    </p>
+
+    <p>Sales Manager</p>
+
+    <p class="sig-company">
+        [[_FAKER('us','company_name','stable')]] Group
+    </p>
+
+    <p class="sig-address">
+        Add: [[_FAKER('us','company_location','stable')]]
+        <br>Tel.: +1 [[random_digits(3)]]-2[[random_digits(4)]]1
+        <br>Fax. +1 [[random_digits(3)]]-2[[random_digits(5)]]
+    </p>
+
+</div>
+</body>
+</html>

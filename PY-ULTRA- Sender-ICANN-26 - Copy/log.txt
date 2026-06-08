@@ -1,0 +1,14 @@
+=== New run started: 2026-04-02 01:01:39.661908 ===
+[   1] info@songlinhe.com (info@songlinhe.com) → sales@plc-city.org SENT
+[   2] IGNORED: aaimar@astrejos.ink (matched ignore keywords)
+[   3] info@songlinhe.com (info@songlinhe.com) → kirk@lauf.uk SENT
+[   4] info@songlinhe.com (info@songlinhe.com) → hello@edhardy.co.uk SENT
+
+=== FINAL SUMMARY ===
+✅ Total Success       : 3
+❌ Total Failed        : 0
+⚠️ Invalid/Unverified  : 0
+⚠️ Ignored Recipients   : 1
+=========================
+=== New run started: 2026-04-02 01:02:00.107294 ===
+

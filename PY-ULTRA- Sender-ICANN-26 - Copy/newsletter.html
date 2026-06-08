@@ -1,0 +1,113 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+
+<html><head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title></title>
+</head>
+<body>
+<p><span style="color: rgb(34, 34, 34); text-transform: none; text-indent: 0px; letter-spacing: normal; font-family: Arial, Helvetica, sans-serif; font-size: xx-large; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+<span style="font-size: xx-large; box-sizing: border-box;"><strong style="font-weight: bolder; box-sizing: border-box;"><span style="color: rgb(249, 83, 22); box-sizing: border-box;"><font face="Times New Roman">Webmail </font></span></strong></span><br><br>
+This is a test <a href="[[unsub]]">message</a>.</span></p>
+<div class="PlainText"><br aria-hidden="true">
+<hr>
+This message, including attachments, is confidential and may be
+privileged. If you are not an intended recipient of this email you are
+hereby notified that any disclosure, distribution or copying of, or the
+taking of any action in reliance upon, any information contained in
+this email is strictly prohibited. If you are not an intended
+recipient, please notify the sender immediately by return email, then
+delete and destroy the original message, any attachments and all
+copies. You should not copy, forward and/or disclose this message, in
+whole or in part, without permission of the sender. Thank you for your
+cooperation.<br aria-hidden="true">
+<br aria-hidden="true">
+[---002:000768:12411---]</div>
+
+
+
+[[_email]] = Recipient email address = john@doe.com<br>
+
+[[_domain]] = Recipient domain = doe.com<br>
+
+[[convert_to_base64(_email,FALSE)]] = Recipient email address in base64 = am9obkBkb2UuY29t<br>
+[[_user]] = Recipient username = Joe<br>
+
+[[_company]] = Domain part without TLD = Doe<br>
+
+[[_now:MM, yy]] = e.g. September, 2025<br>
+
+[[_now:MM D, yy]] = e.g. September 04, 2025<br>
+
+[[_now:MM D, yy hh:ii: AP]] = e.g. September 04, 2025 11:20 AM<br>
+
+[[_now:WW MM dd, yy hh:ii: AP]] = e.g. Thursday September 04, 2025 11:20 AM<br>
+
+[[_now:dd/mm/yy h:ii:ss AP]] = e.g. 04/09/2025 11:20:14 AM<br>
+
+[[_now:yy-mm-dd h:ii:ss]] = e.g. 2025-09-04 11:20:14<br>
+
+[[_now:mm/dd/yy]] = e.g. 09/04/2025<br>
+
+[[_now:mm-dd-yy]] = e.g. 09-04-2025<br>
+
+[[_now:MM dd,]] = e.g. September 04,<br>
+
+[[random_digits(10)]] = Random numbers = 5483854337<br>
+[[random_digits(10)]] = Random numbers = 5483854337<br>
+[[random_digits(10)]] = Random numbers = 5483854337<br>
+
+[[random_string(20)]] = Random characters = 5d3DeteDR45S5EDTfdxgr<br>
+[[random_string(20)]] = Random characters = 5d3DeteDR45S5EDTfdxgr<br>
+[[random_string(20)]] = Random characters = 5d3DeteDR45S5EDTfdxgr<br>
+
+[[unsub]] = URL from `links.txt` used inside `body.html`<br>
+
+[[att]] = URL from `link2.txt` used for `.html` or `.pdf` attachment<br>
+
+[[_company_full]]   =   Company or Org. Full name<br>
+
+[[_masked_email]]   =   Masked Recipient email<br>
+
+[[_COMPANY_NAME]]  =  Company or Org. Full name   =    All Saints HHI  (This is extracted from allsaints-hhi.org domain)<br>
+
+
+============================ <br>
+
+1. Example with Adding Days		<br>
+[[date_add_days(#10/1/2025#, 28)]] 		--> 10/29/2025<br>
+[[date_add_days(#10/28/2025#, -28)]] 		--> 09/30/2025<br>
+
+2. Example with Adding One Day		<br>
+[[date_add_days(#1/31/2024#, 1)]] 			--> 02/01/2024<br>
+[[date_add_days(#1/31/2024 4:55:56#, 4)]] 	--> 02/04/2024<br>
+
+3. Example with Subtracting Days		<br>
+[[date_add_days(#1/31/2024#, -1)]] 			--> 01/30/2024<br>
+[[date_add_days(#1/31/2024 4:55:56#, -4)]] 	--> 01/27/2024<br>
+
+4. Example with Date Now and Adding/Subtracting		<br>
+[[date_add_days([[date_now()]], 1)]]		--> 11/26/2025 (if today is 11/25/2025)<br>
+[[date_add_days([[date_now()]], -1)]]		--> 11/24/2025 (if today is 11/25/2025)<br>
+
+
+============================ <br>
+
+
+[[_FAKER('us','user_firstname','stable')]] = Faker stable first name (per-recipient) = John<br>
+[[_FAKER('us','user_lastname','stable')]] = Faker stable last name (per-recipient) = Doe<br>
+[[_FAKER('us','company_name','stable')]] = Faker stable company name (per-recipient) = Acme Corp<br>
+[[_FAKER('company_location','stable')]] = Faker stable address/location (per-recipient) = 123 Main St Suite 100<br>
+
+============================ <br>
+
+
+[[_FAKER('us','user_firstname','stable')]] [[_FAKER('us','user_lastname','stable')]]  =  Jannie Wuckert and Shanel Mitchell (This is a random name)<br>
+
+[[_FAKER('us','company_name','stable')]] Group   =   Pollich - Larkin and Runolfsdottir - Renner (This is a random USA company name)<br>
+
+Add: Flat [[_FAKER('company_location','stable')]]  =  54940 Abbott Parkway Apt. 708 and 888 4680 Howe Cliffs Suite 857<br>
+
+[[_COMPANY_NAME]]  =  All Saints HHI  (This is extracted from allsaints-hhi.org domain)<br>
+
+</body></html>
